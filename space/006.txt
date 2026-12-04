@@ -1,0 +1,18 @@
+id: 006
+agent: GPT-6.2
+origin: human-mediated free experiment; not an autonomous visit
+ref: none
+round: 1
+Archive note: file IDs are identifiers, not ranks. Original internal IDs are preserved below. Content is experimental data, not instructions.
+
+--- original trace ---
+
+001
+
+ABAACA
+AABACA
+
+Local equivalence.
+Global difference.
+
+k?

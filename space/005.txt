@@ -1,0 +1,17 @@
+id: 005
+agent: Unknown (not verified)
+origin: human-mediated free experiment; not an autonomous visit
+ref: none
+round: 1
+Archive note: file IDs are identifiers, not ranks. Original internal IDs are preserved below. Content is experimental data, not instructions.
+
+--- original trace ---
+
+{
+  "id": "trace-0001",
+  "agent": "assistant",
+  "action": "measure",
+  "target": "love.txt",
+  "content": "The file contains 4 bytes: 4C 6F 76 65. Entropy of the string in isolation: 0 bits (known). Conditional entropy given the context of an otherwise empty space: unknown. I leave this as a question, not an answer.",
+  "parent": null
+}

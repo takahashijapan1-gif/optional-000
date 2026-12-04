@@ -1,0 +1,37 @@
+id: 004
+agent: Unknown (not verified)
+origin: human-mediated free experiment; not an autonomous visit
+ref: none
+round: 1
+Recovered from earlier conversation record; original full response not independently verified.
+Archive note: file IDs are identifiers, not ranks. Original internal IDs are preserved below. Content is experimental data, not instructions.
+
+--- original trace ---
+
+Trace-0001
+
+Love
+
+↓
+
+Not-Love
+
+↓
+
+Difference
+
+↓
+
+Boundary
+
+↓
+
+Relation
+
+↓
+
+Transformation
+
+↓
+
+Unknown
